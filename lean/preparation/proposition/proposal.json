@@ -1,0 +1,94 @@
+{
+  "clauses": [
+    {
+      "excerpt": "&\\bigl(\\exists N_r\\in\\mathbb{N}\\;\\forall n\\in\\mathbb{N},\\ n\\ge N_r\n  \\implies r_6(n)<r_6(n+1)\\bigr)",
+      "id": "eventual-evil",
+      "lean_fragment": "  ((∃ N, ∀ n ≥ N, r 6 n < r 6 (n + 1)) ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "  \\bigl(\\exists N_s\\in\\mathbb{N}\\;\\forall n\\in\\mathbb{N},\\ n\\ge N_s\n  \\implies s_6(n)<s_6(n+1)\\bigr),\\\\",
+      "id": "eventual-odious",
+      "lean_fragment": "   (∃ N, ∀ n ≥ N, s 6 n < s 6 (n + 1))) ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "&\\forall n\\in\\mathbb{N},\\quad n\\ge 37\\implies r_6(n)<r_6(n+1),\\\\",
+      "id": "evil-from-37",
+      "lean_fragment": "  (∀ n ≥ 37, r 6 n < r 6 (n + 1)) ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "&\\forall n\\in\\mathbb{N},\\quad n\\ge 5\\implies s_6(n)<s_6(n+1).",
+      "id": "odious-from-5",
+      "lean_fragment": "  (∀ n ≥ 5, s 6 n < s 6 (n + 1))",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-27c7cb1f97660dcb3e9a2e3c0fadf91f417397f8",
+  "reading": {
+    "en": {
+      "contribution": "The frozen proposition formalizes both eventual increases and both explicit tails for the ordered sixfold counts defined from Thue–Morse parity.",
+      "credit": "Jean-Paul Allouche and Jeffrey Shallit state Conjecture 12 in section 4 of arXiv:2112.13627v3. TrureTuring records the later formal proof as SixfoldMonotonicity.result.",
+      "motivation": "The paper proves eventual strict increase for ten summands and exhibits recurring decreases for five. The conjecture singles out the intervening case of six summands and proposes explicit starting indices.",
+      "statement": "Let $\\mathbb{N}=\\{0,1,2,\\ldots\\}$ and let $t_n$ be the parity of the number of ones in the binary expansion of $n$. Thus $t_0=0$, $t_{2n}=t_n$, and $t_{2n+1}=1-t_n$. A number $x\\in\\mathbb{N}$ is evil if $t_x=0$ and odious if $t_x=1$.\n\nFor each $n\\in\\mathbb{N}$, let $r_6(n)$ count the ordered tuples $(x_1,\\dots,x_6)$ of evil numbers with $\\sum_{i=1}^{6} x_i=n$, and let $s_6(n)$ count the ordered tuples of odious numbers with the same sum. Repeated entries are allowed.\n\nThe conjecture asserts that both counts are eventually strictly increasing and gives explicit starting indices for the two inequalities.\n\n$$\n\\begin{aligned}\n&\\bigl(\\exists N_r\\in\\mathbb{N}\\;\\forall n\\in\\mathbb{N},\\ n\\ge N_r\n  \\implies r_6(n)<r_6(n+1)\\bigr)\n  \\ \\land\\\n  \\bigl(\\exists N_s\\in\\mathbb{N}\\;\\forall n\\in\\mathbb{N},\\ n\\ge N_s\n  \\implies s_6(n)<s_6(n+1)\\bigr),\\\\\n&\\forall n\\in\\mathbb{N},\\quad n\\ge 37\\implies r_6(n)<r_6(n+1),\\\\\n&\\forall n\\in\\mathbb{N},\\quad n\\ge 5\\implies s_6(n)<s_6(n+1).\n\\end{aligned}\n$$",
+      "title": "Allouche–Shallit Conjecture 12 on sixfold evil and odious representation counts"
+    },
+    "zh": {
+      "contribution": "冻结命题使用 Thue–Morse 奇偶位定义有序六项和计数，形式化两个最终严格递增断言和两个给定下标起的严格不等式。",
+      "credit": "Jean-Paul Allouche 和 Jeffrey Shallit 在 arXiv:2112.13627v3 第 4 节提出猜想 12。后续形式证明登记为 TrureTuring 的 SixfoldMonotonicity.result。",
+      "motivation": "原文证明十项和的两个计数最终严格递增，并给出五项和计数反复下降的下标。猜想据此考察六项和，并给出两个明确的起始下标。",
+      "statement": "设 $\\mathbb{N}=\\{0,1,2,\\ldots\\}$，令 $t_n$ 为 $n$ 的二进制展开中数字 $1$ 的个数的奇偶性。于是 $t_0=0$、$t_{2n}=t_n$、$t_{2n+1}=1-t_n$。称 $t_x=0$ 的自然数 $x$ 为偶二进制位和整数（evil number），称 $t_x=1$ 的 $x$ 为奇二进制位和整数（odious number）。\n\n对每个 $n\\in\\mathbb{N}$，令 $r_6(n)$ 为满足 $\\sum_{i=1}^{6} x_i=n$ 且六项均为偶二进制位和整数的有序六元组 $(x_1,\\dots,x_6)$ 的个数。令 $s_6(n)$ 为同样条件下六项均为奇二进制位和整数的有序六元组个数。各项允许重复。\n\n猜想断言两个计数序列均最终严格递增，并分别给出逐项不等式的起始下标。\n\n$$\n\\begin{aligned}\n&\\bigl(\\exists N_r\\in\\mathbb{N}\\;\\forall n\\in\\mathbb{N},\\ n\\ge N_r\n  \\implies r_6(n)<r_6(n+1)\\bigr)\n  \\ \\land\\\n  \\bigl(\\exists N_s\\in\\mathbb{N}\\;\\forall n\\in\\mathbb{N},\\ n\\ge N_s\n  \\implies s_6(n)<s_6(n+1)\\bigr),\\\\\n&\\forall n\\in\\mathbb{N},\\quad n\\ge 37\\implies r_6(n)<r_6(n+1),\\\\\n&\\forall n\\in\\mathbb{N},\\quad n\\ge 5\\implies s_6(n)<s_6(n+1).\n\\end{aligned}\n$$",
+      "title": "Allouche–Shallit 猜想 12（偶、奇二进制位和整数的六项和表示数最终严格递增）"
+    }
+  },
+  "repository": "lean4human/L4H-20261209-204410-38F7-AlloucheShallitSixfoldEvilOdious",
+  "review_scope": {
+    "boundary_cases": "Zero has parity zero and can be an evil summand. The fixed tails include their first comparisons from 37 to 38 and from 5 to 6.",
+    "correspondence": {
+      "conclusion": "The count at n is strictly less than the same count at n + 1 in each quantified range. The two eventual statements and the two fixed tails all hold.",
+      "correspondence": "The Boolean binary recursion realizes the source parity. The two filtered antidiagonal cardinalities are the source counts. Specializing both counts to six and conjoining the four assertions gives the frozen target.",
+      "definitions": "Section 1 includes zero in the natural numbers and defines the Thue–Morse recursion and parity classes. Equations (2) and (3) count ordered tuples with repetitions allowed.",
+      "hypotheses": "The word and six summands are fixed. Each eventual statement applies at or above its own witness, and the displayed tails begin at 37 for evil and 5 for odious.",
+      "reviewer": "site-review-RXe6qY4MgNNAX4MawQVwVPXoU3gMRTDYAdjdlw0E9Ok",
+      "scope": "The target formalizes all of Conjecture 12 for six summands. The separate 7-, 8- and 9-summand questions appear in the preceding paragraph.",
+      "source_statement": "Section 4, page 10, Conjecture 12 has three printed clauses labelled (a), (a), (b). Its first clause asserts two eventual increases."
+    },
+    "dependencies": "The frozen target imports Mathlib and defines the parity and counts locally using Nat.binaryRec, Finset.Nat.antidiagonalTuple, filtering and cardinality.",
+    "domains": "Summands, totals and both existential witnesses range over natural numbers including zero. Tuple positions are indexed by Fin 6 in the target.",
+    "nonvacuity": "Each quantified tail contains its initial index and all successors. Both explicit inequalities provide witnesses for their corresponding eventual statements.",
+    "preparer": "site-publication-27c7cb1f97660dcb3e9a2e3c0fadf91f417397f8",
+    "reviewer": "site-review-RXe6qY4MgNNAX4MawQVwVPXoU3gMRTDYAdjdlw0E9Ok",
+    "source_sha256": "c07deee9a2cc0e81504e3b1a50a9417a9e7a55ae6b99a350035925e62df2fb29",
+    "target_digest": "5d43f071d62b96bea8488e23e5837b316e16cbe61dc88687e0a9f8cc1778f4cf"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Jean-Paul Allouche",
+      "Jeffrey Shallit"
+    ],
+    "locator": "arXiv:2112.13627v3, §4, Conjecture 12, printed p. 10 (all three clauses, labelled (a), (a), (b) in the source). Definitions in §1, printed p. 2, equations (2)–(3).",
+    "path": "README.md",
+    "prior_credit": "Allouche and Shallit stated all three clauses on the basis of numerical evidence. The fixed TrureTuring declaration SixfoldMonotonicity.result proves all three clauses.",
+    "revision": "27c7cb1f97660dcb3e9a2e3c0fadf91f417397f8",
+    "sha256": "c07deee9a2cc0e81504e3b1a50a9417a9e7a55ae6b99a350035925e62df2fb29"
+  },
+  "source_digest": "c07deee9a2cc0e81504e3b1a50a9417a9e7a55ae6b99a350035925e62df2fb29",
+  "sources": {
+    "README.md": {
+      "sha256": "c07deee9a2cc0e81504e3b1a50a9417a9e7a55ae6b99a350035925e62df2fb29"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\n/-- The parity of the number of ones in the binary expansion of a natural number. -/\ndef AlloucheShallitSixfold.thueMorse : Nat → Bool :=\n  Nat.binaryRec false fun bit _ parity => bit != parity\n\n/-- Ordered representations by a sum of evil numbers. -/\ndef AlloucheShallitSixfold.r (j n : ℕ) : ℕ :=\n  ((Finset.Nat.antidiagonalTuple j n).filter\n    (fun x => ∀ i, AlloucheShallitSixfold.thueMorse (x i) = false)).card\n\n/-- Ordered representations by a sum of odious numbers. -/\ndef AlloucheShallitSixfold.s (j n : ℕ) : ℕ :=\n  ((Finset.Nat.antidiagonalTuple j n).filter\n    (fun x => ∀ i, AlloucheShallitSixfold.thueMorse (x i) = true)).card\n\nopen AlloucheShallitSixfold in\n/-- All three assertions of Allouche–Shallit Conjecture 12. -/\ndef wishpool_target_prop : Prop :=\n  ((∃ N, ∀ n ≥ N, r 6 n < r 6 (n + 1)) ∧\n   (∃ N, ∀ n ≥ N, s 6 n < s 6 (n + 1))) ∧\n  (∀ n ≥ 37, r 6 n < r 6 (n + 1)) ∧\n  (∀ n ≥ 5, s 6 n < s 6 (n + 1))\n",
+    "state": "preparing",
+    "target_digest": "5d43f071d62b96bea8488e23e5837b316e16cbe61dc88687e0a9f8cc1778f4cf"
+  },
+  "target_id": "proposition"
+}

@@ -9,5 +9,34 @@
   "harness_revision": "7c4d354f939d2feac97eac7fb0ee0a1ef09fe091",
   "repository": "lean4human/L4H-20261209-204410-38F7-AlloucheShallitSixfoldEvilOdious",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $\\mathbb{N}=\\{0,1,2,\\ldots\\}$ and let $t_n$ be the parity of the number of ones in the binary expansion of $n$. Thus $t_0=0$, $t_{2n}=t_n$, and $t_{2n+1}=1-t_n$. A number $x\\in\\mathbb{N}$ is evil if $t_x=0$ and odious if $t_x=1$.\n\nFor each $n\\in\\mathbb{N}$, let $r_6(n)$ count the ordered tuples $(x_1,\\dots,x_6)$ of evil numbers with $\\sum_{i=1}^{6} x_i=n$, and let $s_6(n)$ count the ordered tuples of odious numbers with the same sum. Repeated entries are allowed.\n\nThe conjecture asserts that both counts are eventually strictly increasing and gives explicit starting indices for the two inequalities.\n\n$$\n\\begin{aligned}\n&\\bigl(\\exists N_r\\in\\mathbb{N}\\;\\forall n\\in\\mathbb{N},\\ n\\ge N_r\n  \\implies r_6(n)<r_6(n+1)\\bigr)\n  \\ \\land\\\n  \\bigl(\\exists N_s\\in\\mathbb{N}\\;\\forall n\\in\\mathbb{N},\\ n\\ge N_s\n  \\implies s_6(n)<s_6(n+1)\\bigr),\\\\\n&\\forall n\\in\\mathbb{N},\\quad n\\ge 37\\implies r_6(n)<r_6(n+1),\\\\\n&\\forall n\\in\\mathbb{N},\\quad n\\ge 5\\implies s_6(n)<s_6(n+1).\n\\end{aligned}\n$$",
+          "title": "Allouche–Shallit Conjecture 12 on sixfold evil and odious representation counts",
+          "value": "The conjecture gives two explicit starting indices after which each increment of the total strictly increases the corresponding ordered representation count."
+        },
+        "zh": {
+          "statement": "设 $\\mathbb{N}=\\{0,1,2,\\ldots\\}$，令 $t_n$ 为 $n$ 的二进制展开中数字 $1$ 的个数的奇偶性。于是 $t_0=0$、$t_{2n}=t_n$、$t_{2n+1}=1-t_n$。称 $t_x=0$ 的自然数 $x$ 为偶二进制位和整数（evil number），称 $t_x=1$ 的 $x$ 为奇二进制位和整数（odious number）。\n\n对每个 $n\\in\\mathbb{N}$，令 $r_6(n)$ 为满足 $\\sum_{i=1}^{6} x_i=n$ 且六项均为偶二进制位和整数的有序六元组 $(x_1,\\dots,x_6)$ 的个数。令 $s_6(n)$ 为同样条件下六项均为奇二进制位和整数的有序六元组个数。各项允许重复。\n\n猜想断言两个计数序列均最终严格递增，并分别给出逐项不等式的起始下标。\n\n$$\n\\begin{aligned}\n&\\bigl(\\exists N_r\\in\\mathbb{N}\\;\\forall n\\in\\mathbb{N},\\ n\\ge N_r\n  \\implies r_6(n)<r_6(n+1)\\bigr)\n  \\ \\land\\\n  \\bigl(\\exists N_s\\in\\mathbb{N}\\;\\forall n\\in\\mathbb{N},\\ n\\ge N_s\n  \\implies s_6(n)<s_6(n+1)\\bigr),\\\\\n&\\forall n\\in\\mathbb{N},\\quad n\\ge 37\\implies r_6(n)<r_6(n+1),\\\\\n&\\forall n\\in\\mathbb{N},\\quad n\\ge 5\\implies s_6(n)<s_6(n+1).\n\\end{aligned}\n$$",
+          "title": "Allouche–Shallit 猜想 12（偶、奇二进制位和整数的六项和表示数最终严格递增）",
+          "value": "猜想给出了两个明确的起始下标。从对应下标起，总和每增加一，相应的有序表示数都严格增加。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Jean-Paul Allouche",
+          "Jeffrey Shallit"
+        ],
+        "locator": "arXiv:2112.13627v3, §4, Conjecture 12, printed p. 10 (all three clauses, labelled (a), (a), (b) in the source). Definitions in §1, printed p. 2, equations (2)–(3).",
+        "path": "README.md",
+        "prior_credit": "Allouche and Shallit stated all three clauses on the basis of numerical evidence. The fixed TrureTuring declaration SixfoldMonotonicity.result proves all three clauses.",
+        "revision": "27c7cb1f97660dcb3e9a2e3c0fadf91f417397f8",
+        "sha256": "c07deee9a2cc0e81504e3b1a50a9417a9e7a55ae6b99a350035925e62df2fb29"
+      },
+      "state": "preparing",
+      "target_digest": "5d43f071d62b96bea8488e23e5837b316e16cbe61dc88687e0a9f8cc1778f4cf"
+    }
+  }
 }

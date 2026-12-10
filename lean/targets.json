@@ -24,6 +24,30 @@
           "value": "猜想给出了两个明确的起始下标。从对应下标起，总和每增加一，相应的有序表示数都严格增加。"
         }
       },
+      "review": {
+        "boundary_cases": "Zero has parity zero and can be an evil summand. The fixed tails include their first comparisons from 37 to 38 and from 5 to 6.",
+        "correspondence": {
+          "conclusion": "The count at n is strictly less than the same count at n + 1 in each quantified range. The two eventual statements and the two fixed tails all hold.",
+          "correspondence": "The Boolean binary recursion realizes the source parity. The two filtered antidiagonal cardinalities are the source counts. Specializing both counts to six and conjoining the four assertions gives the frozen target.",
+          "definitions": "Section 1 includes zero in the natural numbers and defines the Thue–Morse recursion and parity classes. Equations (2) and (3) count ordered tuples with repetitions allowed.",
+          "hypotheses": "The word and six summands are fixed. Each eventual statement applies at or above its own witness, and the displayed tails begin at 37 for evil and 5 for odious.",
+          "reviewer": "site-review-RXe6qY4MgNNAX4MawQVwVPXoU3gMRTDYAdjdlw0E9Ok",
+          "scope": "The target formalizes all of Conjecture 12 for six summands. The separate 7-, 8- and 9-summand questions appear in the preceding paragraph.",
+          "source_statement": "Section 4, page 10, Conjecture 12 has three printed clauses labelled (a), (a), (b). Its first clause asserts two eventual increases."
+        },
+        "dependencies": "The frozen target imports Mathlib and defines the parity and counts locally using Nat.binaryRec, Finset.Nat.antidiagonalTuple, filtering and cardinality.",
+        "domains": "Summands, totals and both existential witnesses range over natural numbers including zero. Tuple positions are indexed by Fin 6 in the target.",
+        "evidence": {
+          "audit_sha256": "35c223d402c7cc203687f2fbbb2c8cd1f4667d92a70e01274395d17e969b57c8",
+          "owner_pull_request": 1,
+          "proposal_sha256": "be3d031c3be735dde93ee57925433b0281df02a8d02a126c1675968cb041a3d9"
+        },
+        "nonvacuity": "Each quantified tail contains its initial index and all successors. Both explicit inequalities provide witnesses for their corresponding eventual statements.",
+        "preparer": "site-publication-27c7cb1f97660dcb3e9a2e3c0fadf91f417397f8",
+        "reviewer": "site-review-RXe6qY4MgNNAX4MawQVwVPXoU3gMRTDYAdjdlw0E9Ok",
+        "source_sha256": "c07deee9a2cc0e81504e3b1a50a9417a9e7a55ae6b99a350035925e62df2fb29",
+        "target_digest": "5d43f071d62b96bea8488e23e5837b316e16cbe61dc88687e0a9f8cc1778f4cf"
+      },
       "source": {
         "authors": [
           "Jean-Paul Allouche",
@@ -35,7 +59,7 @@
         "revision": "27c7cb1f97660dcb3e9a2e3c0fadf91f417397f8",
         "sha256": "c07deee9a2cc0e81504e3b1a50a9417a9e7a55ae6b99a350035925e62df2fb29"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "5d43f071d62b96bea8488e23e5837b316e16cbe61dc88687e0a9f8cc1778f4cf"
     }
   }

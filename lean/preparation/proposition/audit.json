@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The threshold itself is included by ≤. The first comparison on the chosen tail is from N to N + 1.",
+      "clause": "eventual-evil",
+      "conclusion": "Each eligible n satisfies r 6 n < r 6 (n + 1), so the evil count is strictly increasing on a tail.",
+      "definitions": "The natural-number binary recursion computes Thue–Morse parity. The finite antidiagonal consists of ordered six-tuples of sum n. The r filter keeps exactly the tuples whose six bits are all false, as in equation (2).",
+      "dependencies": "The frozen target imports Mathlib and defines the parity and counts locally using Nat.binaryRec, Finset.Nat.antidiagonalTuple, filtering and cardinality.",
+      "hypotheses": "For the chosen threshold N, the only restriction on n is N ≤ n. The tuple count uses the fixed Thue–Morse word.",
+      "nonvacuity": "Each natural threshold lies in its own tail, and all its natural successors also lie in that tail.",
+      "quantifiers": "There exists a natural threshold for r alone, followed by every natural n at or above that threshold.",
+      "scope_and_credit": "This is the evil half of the first printed clause (a) of Allouche and Shallit, arXiv v3, page 10.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The threshold itself is included by ≤. The first comparison on the chosen tail is from N to N + 1.",
+      "clause": "eventual-odious",
+      "conclusion": "Each eligible n satisfies s 6 n < s 6 (n + 1), so the odious count is strictly increasing on a tail.",
+      "definitions": "The natural-number binary recursion computes Thue–Morse parity. The finite antidiagonal consists of ordered six-tuples of sum n. The s filter keeps exactly the tuples whose six bits are all true, as in equation (3).",
+      "dependencies": "The frozen target imports Mathlib and defines the parity and counts locally using Nat.binaryRec, Finset.Nat.antidiagonalTuple, filtering and cardinality.",
+      "hypotheses": "For the chosen threshold N, the only restriction on n is N ≤ n. The tuple count uses the fixed Thue–Morse word.",
+      "nonvacuity": "Each natural threshold lies in its own tail, and all its natural successors also lie in that tail.",
+      "quantifiers": "There exists a natural threshold for s alone, followed by every natural n at or above that threshold.",
+      "scope_and_credit": "This is the odious half of the first printed clause (a) of Allouche and Shallit, arXiv v3, page 10.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At n = 37 the count for 37 must be strictly below the count for 38. The comparison from 36 is outside this clause.",
+      "clause": "evil-from-37",
+      "conclusion": "The source and Lean both require r 6 n < r 6 (n + 1) in the forward direction starting at 37.",
+      "definitions": "The natural-number binary recursion computes Thue–Morse parity. The finite antidiagonal consists of ordered six-tuples of sum n. The r filter keeps exactly the tuples whose six bits are all false, as in equation (2).",
+      "dependencies": "The frozen target imports Mathlib and defines the parity and counts locally using Nat.binaryRec, Finset.Nat.antidiagonalTuple, filtering and cardinality.",
+      "hypotheses": "The lower bound 37 ≤ n is the sole condition on the total, and the count uses the fixed evil set.",
+      "nonvacuity": "The integer 37 satisfies the bound, and every natural successor of 37 remains in the quantified tail.",
+      "quantifiers": "For every natural n, the stated inequality follows from the inclusive lower bound 37 ≤ n.",
+      "scope_and_credit": "This is the second printed clause (a) of Conjecture 12 on page 10, attributed to Allouche and Shallit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At n = 5 the count for 5 must be strictly below the count for 6. The comparison from 4 is outside this clause.",
+      "clause": "odious-from-5",
+      "conclusion": "The source and Lean both require s 6 n < s 6 (n + 1) in the forward direction starting at 5.",
+      "definitions": "The natural-number binary recursion computes Thue–Morse parity. The finite antidiagonal consists of ordered six-tuples of sum n. The s filter keeps exactly the tuples whose six bits are all true, as in equation (3).",
+      "dependencies": "The frozen target imports Mathlib and defines the parity and counts locally using Nat.binaryRec, Finset.Nat.antidiagonalTuple, filtering and cardinality.",
+      "hypotheses": "The lower bound 5 ≤ n is the sole condition on the total, and the count uses the fixed odious set.",
+      "nonvacuity": "The integer 5 satisfies the bound, and every natural successor of 5 remains in the quantified tail.",
+      "quantifiers": "For every natural n, the stated inequality follows from the inclusive lower bound 5 ≤ n.",
+      "scope_and_credit": "This is the printed clause (b) of Conjecture 12 on page 10, attributed to Allouche and Shallit.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "be3d031c3be735dde93ee57925433b0281df02a8d02a126c1675968cb041a3d9",
+  "repository": "lean4human/L4H-20261209-204410-38F7-AlloucheShallitSixfoldEvilOdious",
+  "reviewer_operation": "site-review-RXe6qY4MgNNAX4MawQVwVPXoU3gMRTDYAdjdlw0E9Ok",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The page 10 conjecture has the first printed (a) with both eventual assertions, the second printed (a) with the evil bound 37 and the printed (b) with the odious bound 5. The four audited conjuncts cover all three clauses. The natural-number convention and fixed ordered counts are anchored in section 1 and equations (2)–(3).",
+  "source_digest": "c07deee9a2cc0e81504e3b1a50a9417a9e7a55ae6b99a350035925e62df2fb29",
+  "target_id": "proposition"
+}
